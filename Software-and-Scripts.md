@@ -1,0 +1,2 @@
+# `rational_graph_homology_arxiv.py`
+You can download the script in the source for [this paper.](https://arxiv.org/abs/1505.04125) I believe it is set up only for undirected finite graphs where every edge is interpreted as having length 1. 
